@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DWP Converter</string>
+    <string name="select_audio">Seleccionar audio (WAV, OGG, MP3...)</string>
+    <string name="process_audio">Cortar cromática y exportar</string>
+    <string name="status_idle">Esperando archivo de audio...</string>
+</resources>
