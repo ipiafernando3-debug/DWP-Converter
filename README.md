@@ -1,2 +1,3 @@
-# DWP-Converter
-Está apps es diseñada para arreglar los problemas de las personas que quieren hacer Cromáticas DWP en android sin tener que descargar un emulador ni arriesgar tu dispositivo
+# DWP Converter
+
+Aplicación Android en Kotlin para cargar archivos de audio (`WAV`, `OGG`, `MP3`, etc.), dividir secuencias cromáticas por silencios en muestras limpias y preparar la exportación de instrumentos multi-muestra sin depender de emuladores de PC.
